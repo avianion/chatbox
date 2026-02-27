@@ -22,6 +22,7 @@ export const aiProviderNameHash: Record<ModelProviderEnum, string> = {
   [ModelProviderEnum.Perplexity]: 'Perplexity API',
   [ModelProviderEnum.XAI]: 'xAI API',
   [ModelProviderEnum.OpenRouter]: 'OpenRouter API',
+  [ModelProviderEnum.Avian]: 'Avian API',
   [ModelProviderEnum.Custom]: 'Custom Provider',
 }
 
@@ -75,6 +76,11 @@ export const AIModelProviderMenuOptionList = [
   {
     value: ModelProviderEnum.OpenRouter,
     label: aiProviderNameHash[ModelProviderEnum.OpenRouter],
+    disabled: false,
+  },
+  {
+    value: ModelProviderEnum.Avian,
+    label: aiProviderNameHash[ModelProviderEnum.Avian],
     disabled: false,
   },
   {
